@@ -1,0 +1,9 @@
+だがしや ゆうぐ — 素材の表記（Credits）
+
+掛け声の声（public/sfx/voice-*.m4a）
+  VOICEVOX:ずんだもん
+  Software: VOICEVOX 0.26.3（エンジン 0.26.2） https://voicevox.hiroshiba.jp/
+  Voice: ずんだもん（ノーマル）。VOICEVOX ずんだもん音源利用規約（東北ずん子・ずんだもんプロジェクト https://zunko.jp/con_ongen_kiyaku.html ）に従って利用
+  改変: 1 音ずつ高さと長さ（母音は 0.28 秒まで）を指定して生成し、6kHz より上を弱め、前後の無音を切り詰め、音量を正規化、AAC に変換
+  ソフトと声のデータそのものは含みません。生成した音声だけを含みます。
+  生成の手順: scripts/gen-voice.py・scripts/make-voice.sh
